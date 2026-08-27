@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Video / audio inputs and generated outputs
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.wav
+*.mp3
+*.txt
+*.srt
+
+# Whisper / Hugging Face model cache (if downloaded into the project dir)
+models/
+.cache/
+
+# Secrets
+.env
+*.token
+
+# OS / editor cruft
+.DS_Store
+.idea/
+.vscode/
